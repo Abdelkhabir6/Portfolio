@@ -36,7 +36,7 @@ const projects = {
         'Connexion Google et sauvegarde de la progression',
       ],
       duration: 'Décembre 2026',
-      demoLink: 'https://chess-academy-gilt.vercel.app/',
+      demoLink: 'https://chess-academy-gilt.vercel.app/academy#play',
     },
     {
       title: 'Plateforme de Covoiturage et Envoi de Colis',
