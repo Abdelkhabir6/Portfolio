@@ -41,6 +41,14 @@ export const ProjectCard = ({
               <span>{duration}</span>
             </div>
             <div className="flex gap-2">
+              {demoLink && (
+                <Button variant="outline" size="sm" asChild onClick={(event) => event.stopPropagation()}>
+                  <a href={demoLink} target="_blank" rel="noopener noreferrer" aria-label={`Voir le site de ${title}`}>
+                    <ExternalLink className="w-4 h-4" aria-hidden="true" />
+                    Voir le site
+                  </a>
+                </Button>
+              )}
               {githubLink && (
                 <Button variant="ghost" size="icon" asChild onClick={(e) => e.stopPropagation()}>
                   <a href={githubLink} target="_blank" rel="noopener noreferrer" aria-label="GitHub">

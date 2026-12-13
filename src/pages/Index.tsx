@@ -26,6 +26,19 @@ const skills = {
 const projects = {
   web: [
     {
+      title: 'Chess Academy',
+      description: 'Plateforme francophone pour apprendre les échecs, s’entraîner et analyser ses parties.',
+      technologies: ['Next.js', 'TypeScript', 'FastAPI', 'PostgreSQL', 'Supabase', 'Stockfish'],
+      features: [
+        '36 leçons interactives et variantes d’ouverture commentées',
+        'Parties contre Stockfish et analyse de parties importées en PGN',
+        'Échiquier annotable et navigation coup par coup',
+        'Connexion Google et sauvegarde de la progression',
+      ],
+      duration: 'Décembre 2026',
+      demoLink: 'https://chess-academy-gilt.vercel.app/',
+    },
+    {
       title: 'Plateforme de Covoiturage et Envoi de Colis',
       description: 'Site web facilitant les échanges de colis et le covoiturage avec optimisation d\'itinéraires et géocodage intelligent.',
       technologies: ['React', 'Node.js', 'MySQL', 'API Géocodage'],
